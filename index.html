@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arsalan Khalil | Portfolio</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Arsalan<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Menu" id="mobile-menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Nav Array -->
+    <div class="mobile-nav" id="mobile-nav">
+        <button class="close-menu-btn" id="close-menu-btn"><i class="fa-solid fa-times"></i></button>
+        <ul>
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#skills" class="mobile-link">Skills</a></li>
+            <li><a href="#experience" class="mobile-link">Experience</a></li>
+            <li><a href="#projects" class="mobile-link">Projects</a></li>
+            <li><a href="#education" class="mobile-link">Education</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content" data-aos="fade-up">
+            <p class="greeting">Hello, I'm</p>
+            <h1 class="name">Arsalan Khalil</h1>
+            <h2 class="title" id="typewriter"></h2>
+            <p class="description">
+                A passionate Computer Science student and Front-End Developer crafting beautiful, responsive, and engaging web experiences.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Hire Me <i class="fa-solid fa-paper-plane"></i></a>
+                <a href="#projects" class="btn btn-secondary">View Work <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="hero-image" data-aos="fade-left">
+            <div class="image-wrapper">
+                <i class="fa-solid fa-code hero-icon"></i>
+            </div>
+            <!-- Decorative Elements -->
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section bg-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">About <span>Me</span></h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <p class="lead">I am a passionate Computer Science student currently in my 6th semester at Kohat University of Science and Technology (KUST) with a CGPA of 3.63.</p>
+                    <p>I have a strong interest in front-end web development and enjoy building responsive, user-friendly websites. I am always eager to learn new technologies and improve my skills in web development and problem-solving, aiming to create digital solutions that make a positive impact.</p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <span class="label">Email</span>
+                                <span class="value">arsalankhattak952@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <span class="label">Phone</span>
+                                <span class="value">03331554952</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <span class="label">Location</span>
+                                <span class="value">Pakistan</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">My <span>Skills</span></h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="0">
+                    <i class="fa-brands fa-html5 skill-icon" style="color: #e34c26;"></i>
+                    <h3>HTML</h3>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="50">
+                    <i class="fa-brands fa-css3-alt skill-icon" style="color: #264de4;"></i>
+                    <h3>CSS</h3>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fa-brands fa-square-js skill-icon" style="color: #f0db4f;"></i>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="150">
+                    <i class="fa-brands fa-bootstrap skill-icon" style="color: #7952b3;"></i>
+                    <h3>Bootstrap</h3>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fa-solid fa-laptop-code skill-icon" style="color: var(--primary);"></i>
+                    <h3>Responsive Design</h3>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="250">
+                    <i class="fa-solid fa-puzzle-piece skill-icon" style="color: #ffb703;"></i>
+                    <h3>Problem Solving</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section bg-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">My <span>Experience</span></h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="timeline" data-aos="fade-up">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Front-End Developer</h3>
+                                <h4>DevK Systems, Kohat</h4>
+                            </div>
+                            <span class="timeline-date">6 Months</span>
+                        </div>
+                        <ul class="timeline-tasks">
+                            <li>Built responsive web pages using HTML, CSS, JavaScript framework tools.</li>
+                            <li>Improved UI/UX of various websites providing seamless client experiences.</li>
+                            <li>Worked actively in a team environment to deliver on real projects.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Featured <span>Projects</span></h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="filters" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Websites</button>
+                <button class="filter-btn" data-filter="js">JS Apps</button>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="web" data-aos="fade-up">
+                    <div class="project-img">
+                        <i class="fa-solid fa-laptop-code project-placeholder web-icon"></i>
+                        <div class="project-overlay">
+                            <a href="#" class="view-btn"><i class="fa-solid fa-link"></i></a>
+                            <a href="#" class="view-btn"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A modern, fully responsive portfolio site with AI chatbot integration and dynamic dark mode.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span><span>CSS3</span><span>JS</span><span>AI</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-img">
+                        <i class="fa-solid fa-building project-placeholder web-icon"></i>
+                        <div class="project-overlay">
+                            <a href="#" class="view-btn"><i class="fa-solid fa-link"></i></a>
+                            <a href="#" class="view-btn"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Responsive Business Website</h3>
+                        <p>A corporate business website designed emphasizing clean UI aesthetics and mobile responsiveness.</p>
+                        <div class="project-tags">
+                            <span>Bootstrap</span><span>HTML</span><span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card" data-category="js" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-img">
+                        <i class="fa-brands fa-js project-placeholder js-icon"></i>
+                        <div class="project-overlay">
+                            <a href="#" class="view-btn"><i class="fa-solid fa-link"></i></a>
+                            <a href="#" class="view-btn"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>JavaScript Mini Applications</h3>
+                        <p>A collection of front-end tools and small utility applications built purely with vanilla JS and DOM manipulation.</p>
+                        <div class="project-tags">
+                            <span>JavaScript</span><span>DOM</span><span>Logic</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section bg-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">My <span>Education</span></h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="timeline" data-aos="fade-up">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>BS Computer Science (6th Semester)</h3>
+                                <h4>Kohat University of Science and Technology (KUST)</h4>
+                            </div>
+                            <span class="timeline-date">Current</span>
+                        </div>
+                        <div class="score"><i class="fa-solid fa-star"></i> CGPA: 3.63 / 4.00</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>HSSC (Pre-Engineering)</h3>
+                                <h4>Shaheen Group of Colleges, Mian Khel</h4>
+                            </div>
+                            <span class="timeline-date">Graduated</span>
+                        </div>
+                        <div class="score"><i class="fa-solid fa-award"></i> Marks: 979 / 1100</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Get In <span>Touch</span></h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Let's talk about everything!</h3>
+                    <p>Feel free to reach out to me for any web development opportunities, collaborative projects, or just to say hi.</p>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="info-text">
+                                <h4>Email Me At</h4>
+                                <span>arsalankhattak952@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="info-text">
+                                <h4>Call Me At</h4>
+                                <span>03331554952</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="info-text">
+                                <h4>Location</h4>
+                                <span>Pakistan</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container" data-aos="fade-left">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="Project Inquiry" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" placeholder="Your message details..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Arsalan<span>.</span></div>
+                <div class="social-links flex">
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Arsalan Khalil. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <button id="chatbot-toggle" class="chatbot-toggle" aria-label="Open AI Assistant">
+            <i class="fa-solid fa-robot"></i>
+        </button>
+        <div id="chatbot-window" class="chatbot-window hidden">
+            <div class="chatbot-header">
+                <div class="chatbot-title">
+                    <div class="bot-avatar">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div class="bot-info">
+                        <h4>Arsalan AI</h4>
+                        <span>Online</span>
+                    </div>
+                </div>
+                <button id="chatbot-close" aria-label="Close Assistant"><i class="fa-solid fa-times"></i></button>
+            </div>
+            <div id="chatbot-messages" class="chatbot-messages">
+                <!-- Messages populated by JS -->
+            </div>
+            <form id="chatbot-form" class="chatbot-input">
+                <input type="text" id="chat-input" placeholder="Ask about Arsalan..." autocomplete="off">
+                <button type="submit" id="chat-send" aria-label="Send Message">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
